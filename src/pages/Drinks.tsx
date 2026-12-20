@@ -1,6 +1,6 @@
 
 import { drinkMenu } from '../data/cafe'
-import interiorEnv from '../../assets/environment/interior_env1.jpg'
+const interiorEnv = '/assets/environment/interior_env1.jpg'
 
 export default function Drinks() {
   return (

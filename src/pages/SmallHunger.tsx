@@ -1,7 +1,7 @@
 
 import { Link } from 'react-router-dom'
 import { smallHungerMenu } from '../data/cafe'
-import interiorEnv from '../../assets/environment/interior_env5.jpg'
+	const interiorEnv = '/assets/environment/interior_env5.jpg'
 
 function SmallHunger() {
   return (

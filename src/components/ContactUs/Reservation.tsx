@@ -1,6 +1,6 @@
 
 import { useState, type FormEvent } from 'react'
-import interiorImage from '../../../assets/environment/interior_env3.jpg'
+const interiorImage = '/assets/environment/interior_env3.jpg'
 
 type ReservationStep = 1 | 2 | 3
 type Preference = 'Inside' | 'Outside'

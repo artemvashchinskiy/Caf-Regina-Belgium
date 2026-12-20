@@ -1,6 +1,6 @@
 
 import Reservation from '../components/ContactUs/Reservation'
-import exteriorImage from '../../assets/environment/exterior.jpg'
+const exteriorImage = '/assets/environment/exterior.jpg'
 import PracticalInfoSection from '../components/PracticalInfoSection'
 
 function ContactUs() {

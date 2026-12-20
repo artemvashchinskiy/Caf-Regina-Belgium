@@ -1,5 +1,5 @@
 
-import aboutUsImage from '../../../assets/environment/AboutUs.jpg'
+const aboutUsImage = '/assets/environment/AboutUs.jpg'
 
 export default function History() {
   return (

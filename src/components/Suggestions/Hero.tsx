@@ -1,5 +1,5 @@
 
-import heroImage from '../../../assets/environment/interior_hero.jpg'
+const heroImage = '/assets/environment/interior_hero.jpg'
 
 function Hero() {
   return (

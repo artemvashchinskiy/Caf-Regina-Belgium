@@ -100,25 +100,13 @@ export const drinkMenu = [
 ]
 
 
-// Small Hunger images: /assets/SmallHunger/1.jpg - 23.jpg
-const smallHungerImages = import.meta.glob(
-  '../../assets/SmallHunger/*.jpg',
-  {
-    eager: true,
-    query: '?url',
-    import: 'default',
-  },
-) as Record<string, string>
-
-const smallHungerImageByNumber: Record<number, string> =
-  Object.fromEntries(
-    Object.entries(smallHungerImages).map(([path, image]) => {
-      const filename = path.split('/').pop() ?? ''
-      const number = Number(filename.replace('.jpg', ''))
-
-      return [number, image]
-    }),
-  )
+// Small Hunger images: stored in public/assets/SmallHunger/
+const smallHungerImageByNumber: Record<number, string> = Object.fromEntries(
+  Array.from({ length: 23 }, (_, index) => {
+    const number = index + 1
+    return [number, `/assets/SmallHunger/${number}.jpg`]
+  })
+)
 
 
 export const smallHungerMenu = [
